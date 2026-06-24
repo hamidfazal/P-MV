@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mechanical Ventilation — Dr. Hamid Fazal's Clinical Pulmonology Series</title>
+    <style>
+        /* ── Reset & Base ── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f5f9fe;
+            color: #1e2b3c;
+            line-height: 1.75;
+            padding: 0 1rem 2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 12px 48px rgba(10, 40, 80, 0.08);
+            padding: 2rem 2rem 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        /* ── Typography ── */
+        h1,
+        h2,
+        h3,
+        h4,
+        .hero-title {
+            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: #0b2a4a;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            line-height: 1.2;
+            margin-bottom: 0.25rem;
+        }
+
+        h2 {
+            font-size: 1.85rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #dce8f5;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.6rem;
+        }
+
+        h4 {
+            font-size: 1.15rem;
+            margin-top: 1.4rem;
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        a {
+            color: #1a5c9e;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* ── Hero ── */
+        .hero {
+            background: linear-gradient(135deg, #e7f0fc 0%, #d4e3f5 100%);
+            border-radius: 24px;
+            padding: 2.5rem 2.5rem 2rem;
+            margin-bottom: 2.2rem;
+            border: 1px solid rgba(26, 92, 158, 0.12);
+        }
+
+        .hero-series-brand {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #1a5c9e;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-tagline {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.05rem;
+            color: #1e4a7a;
+            font-weight: 400;
+            margin-top: 0.25rem;
+            margin-bottom: 0.75rem;
+            font-style: italic;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #08315a;
+            line-height: 1.15;
+            margin: 0.25rem 0 0.2rem;
+        }
+
+        .hero-sub {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            color: #1e4a7a;
+            margin-top: 0.3rem;
+        }
+
+        /* ── Author Card ── */
+        .author-card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            background: #f2f7fe;
+            border-radius: 24px;
+            padding: 1.8rem 2rem;
+            margin-bottom: 2.5rem;
+            border: 1px solid #dce8f5;
+            align-items: center;
+        }
+
+        .author-avatar {
+            flex: 0 0 120px;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #ffffff;
+            box-shadow: 0 4px 16px rgba(10, 40, 80, 0.12);
+            background: #dce8f5;
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .author-info {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .author-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #08315a;
+            margin-bottom: 0.1rem;
+        }
+
+        .author-creds {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            color: #1e4a7a;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-bio {
+            font-size: 0.98rem;
+            color: #1e2b3c;
+            margin-bottom: 0.7rem;
+        }
+
+        .author-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 0.65rem;
+            margin: 0.4rem 0 0.5rem;
+        }
+
+        .badge {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            background: #ffffff;
+            color: #1a5c9e;
+            padding: 0.25rem 0.9rem;
+            border-radius: 40px;
+            border: 1px solid #b8d0e8;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .author-quote {
+            font-style: italic;
+            font-size: 1rem;
+            color: #1e4a7a;
+            border-left: 4px solid #1a5c9e;
+            padding-left: 1rem;
+            margin-top: 0.4rem;
+        }
+
+        /* ── Learning Objectives ── */
+        .objectives {
+            background: #f2f7fe;
+            border-radius: 18px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            border-left: 6px solid #1a5c9e;
+        }
+
+        .objectives h3 {
+            margin-top: 0;
+            font-size: 1.25rem;
+        }
+
+        .objectives ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 1.8rem;
+        }
+
+        .objectives ul li {
+            position: relative;
+            padding-left: 1.4rem;
+            font-size: 0.98rem;
+        }
+        .objectives ul li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #1a5c9e;
+            font-weight: 700;
+        }
+
+        /* ── Cards / Boxes ── */
+        .clinical-box {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border: 1px solid #e2ebf5;
+        }
+
+        .pearl-box {
+            background: #e6f0fa;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border-left: 6px solid #1a5c9e;
+        }
+
+        .pitfall-box {
+            background: #fdf2f0;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border-left: 6px solid #b13e3e;
+        }
+
+        .takeaway-box {
+            background: #e7f3e9;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border-left: 6px solid #2a7a4a;
+        }
+
+        .highlight-box {
+            background: #fcf8e8;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border: 1px solid #e8ddb5;
+        }
+
+        .reasoning-box {
+            background: #edf3fc;
+            border-radius: 16px;
+            padding: 1.4rem 1.8rem;
+            margin: 1.6rem 0;
+            border: 1px solid #c9ddf0;
+        }
+
+        .clinical-box h4,
+        .pearl-box h4,
+        .pitfall-box h4,
+        .takeaway-box h4,
+        .highlight-box h4,
+        .reasoning-box h4 {
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+
+        /* ── Tables ── */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 1.6rem 0;
+            border-radius: 14px;
+            border: 1px solid #dce8f5;
+            background: #ffffff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            min-width: 480px;
+        }
+
+        th {
+            background: #e7f0fc;
+            color: #08315a;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            padding: 0.8rem 1rem;
+            text-align: left;
+            border-bottom: 2px solid #b8d0e8;
+        }
+
+        td {
+            padding: 0.7rem 1rem;
+            border-bottom: 1px solid #e2ebf5;
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: 0;
+        }
+
+        /* ── Algorithm / Flow ── */
+        .algorithm {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            margin: 1.8rem 0;
+        }
+
+        .algo-step {
+            background: #f2f7fe;
+            border-radius: 14px;
+            padding: 1rem 1.6rem;
+            border: 1px solid #d4e3f5;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .algo-step .step-label {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            color: #1a5c9e;
+            background: #ffffff;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            border: 1px solid #b8d0e8;
+            white-space: nowrap;
+        }
+
+        .algo-step .step-content {
+            flex: 1;
+            font-size: 0.98rem;
+        }
+
+        .algo-arrow {
+            text-align: center;
+            font-size: 1.6rem;
+            color: #7a9fc9;
+            line-height: 1;
+        }
+
+        /* ── References ── */
+        .ref-card {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 1.4rem 2rem;
+            margin: 1.8rem 0;
+            border: 1px solid #dce8f5;
+        }
+
+        .ref-card ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .ref-card ul li {
+            padding: 0.3rem 0;
+            font-size: 0.92rem;
+            border-bottom: 1px solid #e9eef4;
+        }
+        .ref-card ul li:last-child {
+            border-bottom: 0;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.8rem;
+            border-top: 2px solid #dce8f5;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: #4d6f8f;
+        }
+
+        .footer-brand {
+            font-weight: 600;
+            color: #08315a;
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 700px) {
+            .container {
+                padding: 1rem 1rem 1rem;
+                border-radius: 20px;
+            }
+
+            .hero {
+                padding: 1.6rem 1.2rem;
+            }
+
+            .hero-title {
+                font-size: 2.1rem;
+            }
+
+            .author-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 1.5rem 1.2rem;
+            }
+
+            .author-avatar {
+                flex: 0 0 100px;
+                width: 100px;
+                height: 100px;
+            }
+
+            .author-badges {
+                justify-content: center;
+            }
+
+            .author-quote {
+                text-align: left;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.5rem;
+            }
+            h3 {
+                font-size: 1.2rem;
+            }
+
+            .objectives ul {
+                flex-direction: column;
+                gap: 0.2rem;
+            }
+
+            .algo-step {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.3rem;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .hero-title {
+                font-size: 1.7rem;
+            }
+            .container {
+                padding: 0.8rem 0.8rem 1rem;
+            }
+            .clinical-box,
+            .pearl-box,
+            .pitfall-box,
+            .takeaway-box,
+            .highlight-box,
+            .reasoning-box {
+                padding: 1rem 1.2rem;
+            }
+        }
+
+        /* ── Utility ── */
+        .text-muted {
+            color: #4d6f8f;
+        }
+        .mt-1 {
+            margin-top: 1rem;
+        }
+        .mb-1 {
+            margin-bottom: 1rem;
+        }
+        .fw-600 {
+            font-weight: 600;
+        }
+        .inline-code {
+            font-family: 'SF Mono', 'Courier New', monospace;
+            background: #eef4f9;
+            padding: 0.1rem 0.5rem;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ═══ HERO ═══ -->
+        <header class="hero">
+            <div class="hero-series-brand">Dr. Hamid Fazal · Clinical Pulmonology &amp; Respiratory Medicine Series</div>
+            <div class="hero-tagline">Understanding Respiratory Medicine Through Clinical Reasoning, Evidence, and Compassionate Care</div>
+            <h1 class="hero-title">Mechanical Ventilation</h1>
+            <div class="hero-sub">Principles, Clinical Application, and Practical Bedside Management</div>
+        </header>
+
+        <!-- ═══ AUTHOR CARD ═══ -->
+        <section class="author-card">
+            <div class="author-avatar">
+                <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" loading="lazy" />
+            </div>
+            <div class="author-info">
+                <div class="author-name">Dr. Hamid Fazal</div>
+                <div class="author-creds">MBBS, MD, ECFMG Certified, PGD (Nutrition)</div>
+                <div class="author-bio">
+                    Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Pulmonology, Critical Care Medicine,
+                    Neuropsychiatry, Community Mental Health, Cognitive Aging, Dementia, Chronic Kidney Disease, Dialysis Care,
+                    Clinical Nutrition, and Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning,
+                    evidence-based practice, and compassionate patient-centered care. Through this series, he aims to bridge theoretical
+                    knowledge with real-world medicine, helping learners understand not only <em>what</em> to do but <em>why</em>
+                    clinicians make decisions.
+                </div>
+                <div class="author-badges">
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge">Pulmonology</span>
+                    <span class="badge">Respiratory Medicine</span>
+                    <span class="badge">Critical Care Medicine</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                    <span class="badge">CKD &amp; Dialysis Care</span>
+                    <span class="badge">Clinical Nutrition</span>
+                    <span class="badge">Community Mental Health</span>
+                </div>
+                <div class="author-quote">"Understanding respiratory medicine through clinical reasoning, evidence, and compassionate care."</div>
+            </div>
+        </section>
+
+        <!-- ═══ LEARNING OBJECTIVES ═══ -->
+        <section class="objectives">
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Understand the physiological principles underlying mechanical ventilation</li>
+                <li>Recognize the indications and contraindications for invasive and non-invasive ventilation</li>
+                <li>Interpret ventilator waveforms and pressure–volume loops at the bedside</li>
+                <li>Select appropriate ventilator modes and initial settings for common clinical scenarios</li>
+                <li>Identify and manage ventilator-associated complications and common pitfalls</li>
+                <li>Develop a systematic approach to weaning and liberation from mechanical ventilation</li>
+            </ul>
+        </section>
+
+        <!-- ═══ CONTENT ═══ -->
+
+        <!-- Clinical Introduction -->
+        <h2>Clinical Introduction</h2>
+        <p>
+            It is 3:00 AM in the medical intensive care unit. You are called to the bedside of a 58-year-old man with
+            a history of COPD and heart failure who was admitted earlier with community-acquired pneumonia. Over the
+            past hour, his oxygen saturation has dropped to 82% despite a non-rebreather mask, his respiratory rate
+            has climbed to 38 breaths per minute, and he is using accessory muscles. He is diaphoretic, confused, and
+            barely able to speak in short, gasping phrases. Arterial blood gas shows pH 7.22, PaCO<sub>2</sub> 72 mmHg,
+            PaO<sub>2</sub> 54 mmHg on FiO<sub>2</sub> 0.85.
+        </p>
+        <p>
+            This is the moment when the decision to intubate and initiate mechanical ventilation becomes not just a
+            technical procedure but a critical clinical judgment. The question is not <em>whether</em> to ventilate,
+            but <em>how</em> to ventilate this patient safely, effectively, and with a clear understanding of the
+            underlying pathophysiology. In this chapter, we will walk through the principles of mechanical ventilation
+            as they apply to real-world practice—from the physiology of the respiratory system to the nuances of
+            ventilator management, troubleshooting, and weaning.
+        </p>
+
+        <!-- Anatomy & Physiology Review -->
+        <h2>Anatomy and Physiology Review</h2>
+        <p>
+            To understand mechanical ventilation, we must first revisit the fundamental mechanics of breathing.
+            The respiratory system can be modeled as a single compartment with compliance (C) and resistance (R).
+            Compliance describes the distensibility of the lungs and chest wall—how much volume changes for a given
+            change in pressure. In clinical practice, we measure static compliance (C<sub>st</sub>) as the ratio of
+            tidal volume (V<sub>T</sub>) to plateau pressure (P<sub>plat</sub>) minus positive end-expiratory pressure
+            (PEEP): C<sub>st</sub> = V<sub>T</sub> / (P<sub>plat</sub> – PEEP). Resistance, on the other hand,
+            reflects the impedance to airflow, determined largely by the airway caliber and the properties of the
+            gas itself. The time constant (τ = R × C) describes how quickly the lung fills and empties; a prolonged
+            time constant, as in COPD or asthma, means that the lung requires more time to equilibrate, predisposing
+            to air trapping and auto-PEEP.
+        </p>
+        <p>
+            Pressure, flow, and volume are the three variables we control and monitor during mechanical ventilation.
+            The equation of motion describes the relationship between the pressure applied by the ventilator (P<sub>aw</sub>),
+            the elastic recoil of the lung, and the resistive pressure drop:
+            P<sub>aw</sub> = (V<sub>T</sub> / C) + (R × Flow) + PEEP.
+            Understanding this equation allows us to interpret what we see on the ventilator screen and to make
+            physiologically rational adjustments at the bedside.
+        </p>
+
+        <div class="reasoning-box">
+            <h4>Clinical Reasoning — Why Physiology Matters</h4>
+            <p>
+                When a patient with ARDS has a plateau pressure of 32 cm H<sub>2</sub>O, we recognize that the
+                lung is stiff and that we are approaching the threshold for ventilator-induced lung injury. When a
+                patient with asthma has a prolonged expiratory flow signal on the waveform, we recognize the
+                risk of dynamic hyperinflation. These are not abstract concepts; they are the language of
+                ventilator management, and fluency in this language saves lives.
+            </p>
+        </div>
+
+        <!-- Epidemiology and Risk Factors -->
+        <h2>Epidemiology and Risk Factors</h2>
+        <p>
+            Mechanical ventilation is one of the most common interventions in critical care. Approximately 15–20%
+            of all hospitalized patients in the ICU receive invasive mechanical ventilation at some point during
+            their stay, with the incidence increasing with age and comorbidity burden. The most frequent indications
+            are acute respiratory failure due to pneumonia (community-acquired and hospital-acquired), sepsis,
+            COPD exacerbation, acute respiratory distress syndrome (ARDS), and post-operative respiratory depression.
+            Risk factors for requiring mechanical ventilation include advanced age, pre-existing lung disease,
+            immunosuppression, obesity, and the severity of the underlying acute illness as reflected by scoring
+            systems such as APACHE II or SOFA.
+        </p>
+        <p>
+            In the era of COVID-19, we witnessed a dramatic surge in the use of mechanical ventilation, with
+            ARDS being the predominant phenotype. This experience has reinforced the importance of lung-protective
+            ventilation strategies and the need for a systematic, evidence-based approach to ventilator management.
+        </p>
+
+        <!-- Pathophysiology -->
+        <h2>Pathophysiology</h2>
+        <p>
+            The pathophysiological rationale for mechanical ventilation rests on two broad pillars: gas exchange
+            and work of breathing. In acute respiratory failure, the lung is unable to maintain adequate oxygenation
+            and/or CO<sub>2</sub> clearance, or the patient is unable to sustain the work required to do so. This
+            may result from intrinsic lung pathology (e.g., ARDS, pneumonia, pulmonary edema), airway obstruction
+            (e.g., COPD, asthma), neuromuscular weakness (e.g., Guillain–Barré, myasthenia gravis), or depression of
+            the central respiratory drive (e.g., sedative overdose, brain injury).
+        </p>
+        <p>
+            Mechanical ventilation provides positive pressure to inflate the lungs, reducing the work of breathing
+            and improving gas exchange. However, it is not without consequences. Positive pressure ventilation can
+            reduce venous return, impair cardiac output, and increase intracranial pressure. It can also cause
+            ventilator-induced lung injury (VILI) through volutrauma (overdistension), barotrauma (high airway
+            pressures), atelectrauma (cyclic collapse and reopening), and biotrauma (inflammation). Understanding
+            these mechanisms is central to the concept of lung-protective ventilation.
+        </p>
+
+        <!-- Clinical Presentation -->
+        <h2>Clinical Presentation</h2>
+        <p>
+            The decision to initiate mechanical ventilation is a clinical judgment that integrates history, physical
+            examination, and objective data. The patient in respiratory distress may present with:
+        </p>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Tachypnea</strong> — a compensatory response to hypoxemia or hypercapnia</li>
+            <li><strong>Accessory muscle use</strong> — sternocleidomastoid, scalene, and intercostal retractions indicate increased work of breathing</li>
+            <li><strong>Paradoxical abdominal breathing</strong> — suggests diaphragmatic fatigue</li>
+            <li><strong>Diaphoresis</strong> — a sign of sympathetic activation and impending respiratory failure</li>
+            <li><strong>Confusion or agitation</strong> — may reflect hypercapnia or hypoxemia</li>
+            <li><strong>Cyanosis</strong> — a late sign of severe hypoxemia</li>
+        </ul>
+        <p>
+            In the patient with COPD or asthma, wheezing may be prominent, whereas in ARDS or pneumonia, crackles
+            and reduced breath sounds are more common. The clinical picture, combined with arterial blood gas
+            analysis and pulse oximetry, guides the urgency and approach to ventilation.
+        </p>
+
+        <!-- Clinical Reasoning -->
+        <h2>Clinical Reasoning — The Decision to Ventilate</h2>
+        <p>
+            The decision to intubate is one of the most consequential judgments in medicine. Experienced clinicians
+            evaluate not only the numbers but also the trajectory. A patient with a pH of 7.30 and a PaCO<sub>2</sub>
+            of 60 mmHg might be managed with non-invasive ventilation if they are alert and cooperative, but the
+            same blood gas in a patient who is somnolent and unable to protect their airway demands immediate
+            intubation. The key is to anticipate failure before it occurs. Waiting until the patient is in
+            extremis increases the risk of cardiac arrest, hypoxic brain injury, and difficult airway management.
+        </p>
+        <div class="reasoning-box">
+            <h4>Bedside Reasoning</h4>
+            <p>
+                I often tell residents: "Watch the patient, not just the monitor." A patient who is leaning forward,
+                using all accessory muscles, with a respiratory rate of 40 and a falling saturation despite high-flow
+                oxygen is a patient who needs a definitive airway. The blood gas will confirm what you already know,
+                but do not let the blood gas delay your decision if the clinical picture is clear.
+            </p>
+        </div>
+
+        <!-- Differential Diagnosis -->
+        <h2>Differential Diagnosis — Causes of Respiratory Failure</h2>
+        <p>
+            When considering the need for mechanical ventilation, it is essential to identify the underlying cause
+            of respiratory failure, as this will influence the ventilator strategy. The differential diagnosis can
+            be organized by the pathophysiological category of respiratory failure:
+        </p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>Pathophysiology</th>
+                        <th>Common Causes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Type I (Hypoxemic)</strong></td>
+                        <td>V/Q mismatch, shunt, diffusion impairment</td>
+                        <td>ARDS, pneumonia, pulmonary edema, PE, interstitial lung disease</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Type II (Hypercapnic)</strong></td>
+                        <td>Alveolar hypoventilation, increased dead space</td>
+                        <td>COPD, asthma, neuromuscular disease, sedative overdose, obesity hypoventilation</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mixed</strong></td>
+                        <td>Combined mechanisms</td>
+                        <td>Sepsis, severe pneumonia, cardiogenic shock, ARDS with associated hypercapnia</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Diagnostic Approach -->
+        <h2>Diagnostic Approach</h2>
+        <p>
+            Before and during mechanical ventilation, a systematic diagnostic approach is essential. This includes:
+        </p>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Arterial blood gas (ABG)</strong> — confirms the severity of hypoxemia and hypercapnia, guides initial ventilator settings</li>
+            <li><strong>Chest radiography</strong> — identifies the location and extent of pulmonary pathology, confirms endotracheal tube position</li>
+            <li><strong>Pulse oximetry</strong> — provides continuous monitoring of oxygenation</li>
+            <li><strong>Capnography</strong> — assesses adequacy of ventilation and can detect auto-PEEP</li>
+            <li><strong>Lung ultrasound</strong> — at the bedside, can differentiate between pulmonary edema, pneumonia, and pneumothorax</li>
+            <li><strong>CT chest</strong> — when the diagnosis is uncertain or to assess for complications such as pleural effusion or pneumothorax</li>
+            <li><strong>Microbiology</strong> — sputum cultures, blood cultures, and when appropriate, bronchoscopy with BAL</li>
+        </ul>
+
+        <!-- Severity Assessment -->
+        <h2>Severity Assessment and Risk Stratification</h2>
+        <p>
+            Several scoring systems help clinicians assess the severity of respiratory failure and the likelihood
+            of requiring or failing mechanical ventilation. The <strong>CURB-65</strong> score and the
+            <strong>PSI</strong> (Pneumonia Severity Index) are commonly used in community-acquired pneumonia.
+            In ARDS, the <strong>Berlin definition</strong> stratifies patients into mild, moderate, and severe
+            categories based on the PaO<sub>2</sub>/FiO<sub>2</sub> ratio and PEEP level. The
+            <strong>SOFA</strong> and <strong>APACHE II</strong> scores provide overall prognostic information.
+        </p>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Severity</th>
+                        <th>PaO<sub>2</sub>/FiO<sub>2</sub> (mmHg)</th>
+                        <th>PEEP (cm H<sub>2</sub>O)</th>
+                        <th>Mortality (approx.)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Mild ARDS</strong></td>
+                        <td>200 – 300</td>
+                        <td>≥ 5</td>
+                        <td>~27%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Moderate ARDS</strong></td>
+                        <td>100 – 200</td>
+                        <td>≥ 5</td>
+                        <td>~32%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Severe ARDS</strong></td>
+                        <td>&lt; 100</td>
+                        <td>≥ 10</td>
+                        <td>~45%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>
+            In the patient with COPD, the <strong>BODE index</strong> (Body-mass index, Obstruction, Dyspnea, Exercise)
+            provides prognostic information. At the bedside, we use clinical judgment, trends in ABG, and the
+            patient's work of breathing to guide decision-making.
+        </p>
+
+        <!-- Management Approach -->
+        <h2>Management Approach</h2>
+
+        <h3>Initial Stabilization</h3>
+        <p>
+            The management of a patient requiring mechanical ventilation begins with the ABCs: Airway, Breathing,
+            and Circulation. Ensure a patent airway, provide supplemental oxygen, and assess the patient's
+            hemodynamic status. If the patient is in extremis, proceed with rapid sequence intubation (RSI)
+            with appropriate preoxygenation, positioning, and hemodynamic support. Avoid bag-mask ventilation
+            with excessive pressures that can cause gastric insufflation and aspiration.
+        </p>
+
+        <h3>Oxygen Therapy and Non-Invasive Ventilation</h3>
+        <p>
+            Before proceeding to invasive ventilation, consider whether non-invasive ventilation (NIV) might be
+            appropriate. NIV, delivered via a mask interface, is indicated in patients with acute exacerbations
+            of COPD, cardiogenic pulmonary edema, and in some cases of hypoxemic respiratory failure. However,
+            if the patient is unable to protect their airway, has severe encephalopathy, or shows signs of
+            hemodynamic instability, NIV should not delay intubation.
+        </p>
+
+        <h3>Invasive Mechanical Ventilation — Initial Settings</h3>
+        <p>
+            Once the patient is intubated, the initial ventilator settings should be chosen based on the underlying
+            pathophysiology. For most patients, we start with an <strong>assist-control (AC) mode</strong> or
+            <strong>volume-controlled ventilation (VCV)</strong> with a tidal volume of 6–8 mL/kg of predicted
+            body weight (PBW). The respiratory rate is set to achieve a minute ventilation that normalizes the
+            PaCO<sub>2</sub> while avoiding excessive plateau pressures. We aim for a plateau pressure
+            (P<sub>plat</sub>) &lt; 30 cm H<sub>2</sub>O and a driving pressure (P<sub>plat</sub> – PEEP) &lt; 15 cm H<sub>2</sub>O
+            in patients with ARDS to minimize VILI.
+        </p>
+
+        <div class="clinical-box">
+            <h4>Initial Settings — A Practical Approach</h4>
+            <p><strong>ARDS / Pulmonary edema:</strong> V<sub>T</sub> 6 mL/kg PBW, RR 16–20, PEEP 8–12, FiO<sub>2</sub> titrated to SpO<sub>2</sub> 88–95%.</p>
+            <p><strong>COPD / Asthma:</strong> V<sub>T</sub> 6–8 mL/kg PBW, RR 12–16, PEEP 5–8 (or set at 80% of auto-PEEP), allow permissive hypercapnia if pH &gt; 7.20.</p>
+            <p><strong>Neuromuscular disease:</strong> V<sub>T</sub> 6–8 mL/kg PBW, RR 14–18, PEEP 5–8, careful monitoring of plateau pressure.</p>
+            <p><strong>Post-operative / sedation:</strong> V<sub>T</sub> 8 mL/kg PBW, RR 12–14, PEEP 5, FiO<sub>2</sub> 0.4–0.5.</p>
+        </div>
+
+        <h3>Ventilator Modes</h3>
+        <p>
+            The choice of ventilator mode depends on the patient's condition, the clinical context, and the
+            clinician's familiarity with the mode. Common modes include:
+        </p>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Assist-Control (AC) / Volume Control (VCV)</strong> — delivers a set tidal volume with each breath, either triggered by the patient or delivered at a set rate. Reliable and straightforward, but requires careful monitoring of plateau pressure.</li>
+            <li><strong>Pressure Control (PCV)</strong> — delivers a set inspiratory pressure, with the tidal volume varying based on lung compliance. Useful when airway pressures need to be limited, but requires monitoring of tidal volumes.</li>
+            <li><strong>Pressure Support (PSV)</strong> — a spontaneous mode where the ventilator augments the patient's own inspiratory effort with a set pressure. Used during weaning and in patients with stable respiratory mechanics.</li>
+            <li><strong>Synchronized Intermittent Mandatory Ventilation (SIMV)</strong> — delivers a set number of mandatory breaths that are synchronized with the patient's efforts, allowing spontaneous breaths in between. Useful during weaning.</li>
+            <li><strong>Airway Pressure Release Ventilation (APRV)</strong> — a mode that provides continuous positive airway pressure with periodic releases. Used in severe ARDS as a rescue strategy.</li>
+        </ul>
+
+        <div class="reasoning-box">
+            <h4>Clinical Reasoning — Mode Selection</h4>
+            <p>
+                In the acutely ill patient with ARDS, I typically start with AC-VCV with a low tidal volume and
+                moderate PEEP. This gives me precise control over the delivered tidal volume and allows me to
+                monitor plateau pressures accurately. As the patient improves, I transition to a pressure-support
+                mode to facilitate weaning. The key is to choose a mode that you understand well and that allows
+                you to achieve your physiologic goals.
+            </p>
+        </div>
+
+        <h3>Monitoring During Mechanical Ventilation</h3>
+        <p>
+            Continuous monitoring of the patient and the ventilator is essential. The ventilator screen provides
+            a wealth of information:
+        </p>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Pressure–time and flow–time waveforms</strong> — reveal auto-PEEP, asynchrony, and changes in resistance or compliance</li>
+            <li><strong>Pressure–volume loops</strong> — can detect overdistension and airway obstruction</li>
+            <li><strong>Plateau pressure</strong> — measured during an inspiratory hold, reflects the elastic pressure in the lung</li>
+            <li><strong>Auto-PEEP (intrinsic PEEP)</strong> — measured by an expiratory hold, indicates dynamic hyperinflation</li>
+            <li><strong>Minute ventilation</strong> — the product of tidal volume and respiratory rate, guides overall ventilation</li>
+        </ul>
+
+        <h3>ICU Considerations — Sedation, Paralysis, and Hemodynamics</h3>
+        <p>
+            In the ICU, mechanical ventilation is often accompanied by sedation and, in some cases, neuromuscular
+            blockade. Deep sedation may be necessary for patient-ventilator synchrony and to reduce oxygen
+            consumption, but it comes with the risk of delirium and prolonged mechanical ventilation. Daily
+            sedation vacations and spontaneous awakening trials (SATs) are important to assess the patient's
+            readiness for extubation. Neuromuscular blockade is reserved for severe ARDS (PaO<sub>2</sub>/FiO<sub>2</sub> &lt; 150)
+            and is typically used for a short period (≤ 48 hours). Hemodynamic monitoring is crucial, as positive
+            pressure ventilation can reduce preload and cardiac output.
+        </p>
+
+        <h3>Special Populations</h3>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Obese patients</strong> — require higher PEEP to overcome the increased chest wall weight and improve oxygenation. Consider the use of recruitment maneuvers.</li>
+            <li><strong>Patients with COPD</strong> — require a slow respiratory rate and a long expiratory time to prevent auto-PEEP. Permissive hypercapnia is often acceptable.</li>
+            <li><strong>Patients with asthma</strong> — similar to COPD, with a focus on avoiding dynamic hyperinflation and barotrauma. Higher inspiratory flow rates (80–100 L/min) may be needed to allow adequate expiratory time.</li>
+            <li><strong>Patients with ARDS</strong> — require lung-protective ventilation with low tidal volumes and moderate to high PEEP. Prone positioning and neuromuscular blockade are adjunctive therapies in severe ARDS.</li>
+        </ul>
+
+        <!-- Weaning and Liberation -->
+        <h2>Weaning and Liberation from Mechanical Ventilation</h2>
+        <p>
+            Weaning is the process of reducing ventilatory support and transitioning the patient to spontaneous
+            breathing. It begins when the underlying cause of respiratory failure has improved and the patient
+            is hemodynamically stable, with adequate gas exchange and a clear airway. The <strong>Spontaneous
+            Breathing Trial (SBT)</strong> is the cornerstone of weaning. This involves placing the patient on
+            minimal support (e.g., T-piece, CPAP 5, or pressure support 5–8 cm H<sub>2</sub>O) for 30–120 minutes
+            while monitoring for signs of distress.
+        </p>
+        <p>
+            Criteria for a successful SBT include a respiratory rate &lt; 35/min, SpO<sub>2</sub> &gt; 90%,
+            heart rate &lt; 140/min, and absence of anxiety, diaphoresis, or accessory muscle use. If the patient
+            tolerates the SBT, extubation can be considered. The <strong>rapid shallow breathing index (RSBI)</strong> —
+            the ratio of respiratory rate to tidal volume (in liters) — is a useful predictor of weaning success;
+            an RSBI &lt; 105 breaths/min/L suggests a high likelihood of successful extubation.
+        </p>
+        <div class="pearl-box">
+            <h4>Clinical Pearl — The Daily Weaning Screen</h4>
+            <p>
+                Every morning, we perform a systematic weaning screen: assess the patient's oxygenation (PaO<sub>2</sub>/FiO<sub>2</sub> &gt; 200, PEEP ≤ 8), hemodynamic stability (no vasopressors or low-dose vasopressors), and the ability to initiate a spontaneous breath. This simple ritual has been shown to reduce the duration of mechanical ventilation and should be a part of every ICU's daily routine.
+            </p>
+        </div>
+
+        <!-- Complications -->
+        <h2>Complications of Mechanical Ventilation</h2>
+        <p>
+            Mechanical ventilation is a life-saving intervention, but it is associated with a range of complications
+            that clinicians must anticipate and manage:
+        </p>
+        <ul style="padding-left:1.6rem; margin-bottom:1.2rem;">
+            <li><strong>Ventilator-associated pneumonia (VAP)</strong> — the most common infection in the ICU, with an incidence of 10–20% in ventilated patients. Prevention includes head-of-bed elevation, oral hygiene, and subglottic suctioning.</li>
+            <li><strong>Ventilator-induced lung injury (VILI)</strong> — volutrauma, barotrauma, atelectrauma, and biotrauma. Mitigated by lung-protective ventilation.</li>
+            <li><strong>Barotrauma</strong> — pneumothorax, pneumomediastinum, subcutaneous emphysema. More common in patients with asthma and ARDS.</li>
+            <li><strong>Auto-PEEP</strong> — dynamic hyperinflation leading to hemodynamic compromise and increased work of breathing. Managed by decreasing the respiratory rate, increasing inspiratory flow, and ensuring adequate expiratory time.</li>
+            <li><strong>Patient–ventilator asynchrony</strong> — common and often underrecognized. Can lead to increased work of breathing, discomfort, and prolonged ventilation. Addressed by adjusting ventilator settings, sedation, or mode selection.</li>
+            <li><strong>Hemodynamic compromise</strong> — positive pressure ventilation reduces venous return and cardiac output, particularly in patients with hypovolemia or impaired cardiac function.</li>
+            <li><strong>ICU-acquired weakness</strong> — prolonged sedation and immobility contribute to muscle atrophy. Early mobilization and minimizing sedation are key.</li>
+            <li><strong>Delirium</strong> — common in mechanically ventilated patients, associated with prolonged ICU stay and increased mortality. Preventive strategies include early mobilization, sleep hygiene, and avoiding benzodiazepines.</li>
+        </ul>
+
+        <!-- Prognosis -->
+        <h2>Prognosis</h2>
+        <p>
+            The prognosis of mechanically ventilated patients depends on the underlying illness, the severity of
+            organ dysfunction, and the patient's age and comorbidities. Overall mortality rates for mechanically
+            ventilated patients range from 30% to 50%, with higher rates in patients with ARDS, septic shock, and
+            multi-organ failure. In patients who survive, the recovery can be prolonged, with many patients
+            experiencing persistent physical, cognitive, and psychological sequelae (post-ICU syndrome). Early
+            mobilization, weaning protocols, and multidisciplinary care are essential to improve outcomes.
+        </p>
+
+        <!-- Common Pitfalls -->
+        <h2>Common Pitfalls in Mechanical Ventilation</h2>
+        <div class="pitfall-box">
+            <h4>Diagnostic and Therapeutic Pitfalls</h4>
+            <ul style="padding-left:1.2rem; margin-bottom:0;">
+                <li><strong>Delaying intubation</strong> — waiting too long to intubate a patient in respiratory distress leads to cardiac arrest, difficult airway, and poor outcomes.</li>
+                <li><strong>Using a tidal volume that is too high</strong> — excessive tidal volumes cause volutrauma and increase mortality in ARDS.</li>
+                <li><strong>Failing to recognize auto-PEEP</strong> — missed auto-PEEP can lead to hemodynamic instability and patient–ventilator asynchrony.</li>
+                <li><strong>Inadequate sedation or paralysis</strong> — patient–ventilator asynchrony increases work of breathing and can cause barotrauma.</li>
+                <li><strong>Not monitoring plateau pressure</strong> — plateau pressure is a key indicator of lung stress; failing to measure it is a common error.</li>
+                <li><strong>Premature extubation</strong> — extubating a patient who is not ready can lead to reintubation and worse outcomes. Always perform a systematic weaning assessment.</li>
+                <li><strong>Ignoring the patient's hemodynamics</strong> — positive pressure ventilation affects cardiac output; always monitor hemodynamics and adjust fluids and vasopressors accordingly.</li>
+            </ul>
+        </div>
+
+        <!-- Clinical Pearls -->
+        <h2>Clinical Pearls — Bedside Wisdom</h2>
+        <div class="pearl-box">
+            <ul style="padding-left:1.2rem; margin-bottom:0;">
+                <li><strong>Check the cuff pressure</strong> — a cuff leak can lead to aspiration and inadequate ventilation. The cuff pressure should be maintained at 20–30 cm H<sub>2</sub>O.</li>
+                <li><strong>Listen to the lungs</strong> — auscultate the chest after intubation and daily. Unequal breath sounds may indicate a misplaced tube, pneumothorax, or mucous plug.</li>
+                <li><strong>Watch the waveforms</strong> — the ventilator waveforms are your window into the patient's respiratory mechanics. Learn to read them.</li>
+                <li><strong>Perform a sedation vacation</strong> — daily sedation holds are essential to assess the patient's neurologic status and readiness for weaning.</li>
+                <li><strong>Early mobilization</strong> — even intubated patients can be mobilized with a physical therapist; this reduces ICU-acquired weakness and delirium.</li>
+                <li><strong>Use PEEP judiciously</strong> — PEEP improves oxygenation but can cause hemodynamic compromise. Titrate PEEP to the patient's physiology and monitor the response.</li>
+            </ul>
+        </div>
+
+        <!-- Stepwise Clinical Algorithm -->
+        <h2>Stepwise Clinical Algorithm — Initiation and Management of Mechanical Ventilation</h2>
+        <div class="algorithm">
+            <div class="algo-step">
+                <span class="step-label">Step 1</span>
+                <span class="step-content"><strong>Assess the patient</strong> — determine the need for intubation based on clinical examination, ABG, and trajectory. Secure the airway.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 2</span>
+                <span class="step-content"><strong>Set initial ventilator parameters</strong> — choose mode (AC-VCV or PCV), set V<sub>T</sub> 6–8 mL/kg PBW, RR 14–18, FiO<sub>2</sub> 1.0 initially, PEEP 5–8 (or higher in ARDS).</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 3</span>
+                <span class="step-content"><strong>Confirm tube position</strong> — check chest X-ray, auscultate, and confirm with capnography. Secure the tube.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 4</span>
+                <span class="step-content"><strong>Adjust FiO<sub>2</sub> and PEEP</strong> — titrate to target SpO<sub>2</sub> 88–95% (or 92–96% in normal lungs). Use the ARDSnet PEEP/FiO<sub>2</sub> table as a guide.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 5</span>
+                <span class="step-content"><strong>Monitor plateau pressure and driving pressure</strong> — perform an inspiratory hold. Aim for P<sub>plat</sub> &lt; 30 cm H<sub>2</sub>O and driving pressure &lt; 15 cm H<sub>2</sub>O.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 6</span>
+                <span class="step-content"><strong>Assess for auto-PEEP</strong> — perform an expiratory hold. If auto-PEEP is present, adjust RR, inspiratory flow, and I:E ratio.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 7</span>
+                <span class="step-content"><strong>Manage sedation and patient–ventilator synchrony</strong> — use a sedation protocol, consider neuromuscular blockade if necessary.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 8</span>
+                <span class="step-content"><strong>Daily weaning screen and SBT</strong> — assess readiness daily. If criteria are met, perform an SBT.</span>
+            </div>
+            <div class="algo-arrow">↓</div>
+            <div class="algo-step">
+                <span class="step-label">Step 9</span>
+                <span class="step-content"><strong>Extubation</strong> — if the SBT is successful and the patient can protect their airway, proceed with extubation. Assess for post-extubation stridor.</span>
+            </div>
+        </div>
+
+        <!-- Take-Home Messages -->
+        <h2>Take-Home Messages</h2>
+        <div class="takeaway-box">
+            <ol style="padding-left:1.2rem; margin-bottom:0;">
+                <li><strong>Mechanical ventilation is a tool, not a destination.</strong> It supports the patient while the underlying illness is treated. Always have a plan for weaning.</li>
+                <li><strong>Lung-protective ventilation saves lives.</strong> Use low tidal volumes (6 mL/kg PBW) and limit plateau pressure to &lt; 30 cm H<sub>2</sub>O, especially in ARDS.</li>
+                <li><strong>Watch the patient, not just the monitor.</strong> The clinical examination is indispensable. Work of breathing, mental status, and hemodynamics are vital signs.</li>
+                <li><strong>Prevent complications.</strong> Elevate the head of the bed, perform oral hygiene, and mobilize patients early to reduce VAP and ICU-acquired weakness.</li>
+                <li><strong>Daily weaning screens are essential.</strong> A systematic approach to assessing readiness for extubation reduces the duration of mechanical ventilation.</li>
+                <li><strong>Understand the physiology.</strong> The equation of motion, compliance, resistance, and auto-PEEP are not abstract concepts—they are the language of ventilator management.</li>
+                <li><strong>Sedation is a double-edged sword.</strong> Adequate sedation is necessary for synchrony, but excessive sedation prolongs ventilation and increases delirium.</li>
+                <li><strong>Communicate with the team.</strong> Mechanical ventilation is a multidisciplinary endeavor. Nurses, respiratory therapists, and physicians must work together.</li>
+                <li><strong>Be prepared for failure.</strong> Have a plan for the patient who fails a spontaneous breathing trial or is difficult to ventilate. Consider alternative modes and adjuncts such as prone positioning and ECMO.</li>
+                <li><strong>Always reassess.</strong> The patient's condition changes. Re-evaluate ventilator settings, sedation, and weaning readiness daily—or more often if needed.</li>
+            </ol>
+        </div>
+
+        <!-- References -->
+        <h2>References and Further Reading</h2>
+        <div class="ref-card">
+            <ul>
+                <li>ARDSNet. <em>Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome.</em> N Engl J Med. 2000; 342:1301–1308.</li>
+                <li>Slutsky AS, Ranieri VM. <em>Ventilator-induced lung injury.</em> N Engl J Med. 2013; 369:2126–2136.</li>
+                <li>Gattinoni L, et al. <em>Lung recruitment in patients with the acute respiratory distress syndrome.</em> N Engl J Med. 2006; 354:1775–1786.</li>
+                <li>Papazian L, et al. <em>Neuromuscular blockers in early acute respiratory distress syndrome.</em> N Engl J Med. 2010; 363:1107–1116.</li>
+                <li>Kress JP, et al. <em>Daily interruption of sedative infusions in critically ill patients undergoing mechanical ventilation.</em> N Engl J Med. 2000; 342:1471–1477.</li>
+                <li>National Heart, Lung, and Blood Institute ARDS Clinical Trials Network. <em>Higher versus lower positive end-expiratory pressures in patients with the acute respiratory distress syndrome.</em> N Engl J Med. 2004; 351:327–336.</li>
+                <li>Boles JM, et al. <em>Weaning from mechanical ventilation.</em> Eur Respir J. 2007; 29:1033–1056.</li>
+                <li>Griffiths MJD, et al. <em>Guidelines on the management of acute respiratory distress syndrome.</em> BMJ. 2019; 364:l1230.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="footer">
+            <div class="footer-brand">Dr. Hamid Fazal's Clinical Pulmonology &amp; Respiratory Medicine Series</div>
+            <div style="margin-top:0.3rem;">&copy; 2026 · Mechanical Ventilation · All rights reserved</div>
+            <div style="margin-top:0.2rem; font-size:0.8rem; color:#6f8fb0;">
+                Understanding Respiratory Medicine Through Clinical Reasoning, Evidence, and Compassionate Care
+            </div>
+        </footer>
+
+    </div>
+    <!-- end container -->
+
+</body>
+</html>
